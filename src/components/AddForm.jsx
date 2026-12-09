@@ -41,6 +41,9 @@ const MyAddForm = ({ asin, onCommentAdded }) => {
       setRate("1");
       setEsito("ok");
       onCommentAdded();
+      setTimeout(() => {
+        setEsito(null);
+      }, 2000);
     } catch (err) {
       setEsito(`Invio non riuscito (${err.message})`);
     } finally {
