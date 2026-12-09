@@ -6,10 +6,7 @@ const MyComment = ({ comment, onDelete }) => {
   };
 
   return (
-    <ListGroup.Item
-      className="d-flex flex-column justify-content-center align-items-start w-100 gap-2 p-3"
-      style={{ minWidth: "max-content" }}
-    >
+    <ListGroup.Item className="d-flex flex-column justify-content-center align-items-start w-100 gap-2 p-3">
       <div className="w-100">
         <Badge className="bg-warning text-dark me-1">{comment.rate}</Badge>
         <span className="m-0 text-dark">{comment.comment}</span>
